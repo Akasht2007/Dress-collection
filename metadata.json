@@ -1,0 +1,6 @@
+{
+  "name": "Maren & Co.",
+  "description": "Independent dress house offering curated silk slips, pleated midis, evening gowns, bridesmaid palette coordination, and tailored fit options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

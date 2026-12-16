@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridesmaid Palette Studio — Maren &amp; Co.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1e035060560c7805===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-blush': '#F3E3DC',
+        'pastel-lilac': '#ECE4EE',
+        'pastel-sage': '#E4ECE8',
+        'pastel-cream': '#F5F1EB',
+        'accent': '#7C5E56',
+        'on-accent': '#FFFFFF',
+        'success': '#2E6B4E',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A19',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#1A1918',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F3E3DC',
+        'light-on-primary-container': '#1A1918',
+        'light-secondary': '#6A5B57',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F0DBD6',
+        'light-on-secondary-container': '#3A2E2A',
+        'light-tertiary': '#3B514D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CFE8E2',
+        'light-on-tertiary-container': '#1F3431',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1A1918',
+        'light-surface': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F1EB',
+        'light-surface-container': '#EFEAE2',
+        'light-surface-container-high': '#E8E2D8',
+        'light-surface-container-highest': '#E0D9CE',
+        'light-on-surface': '#1A1918',
+        'light-on-surface-variant': '#5E5D5A',
+        'light-outline': '#8A8782',
+        'light-outline-variant': '#E6E0D8',
+        'dark-primary': '#E4BEB4',
+        'dark-on-primary': '#422A24',
+        'dark-primary-container': '#7C5E56',
+        'dark-on-primary-container': '#FFDBD2',
+        'dark-secondary': '#D6C2BD',
+        'dark-on-secondary': '#3A2E2A',
+        'dark-secondary-container': '#524440',
+        'dark-on-secondary-container': '#E9E1DF',
+        'dark-tertiary': '#B4CBC6',
+        'dark-on-tertiary': '#1F3431',
+        'dark-tertiary-container': '#354B47',
+        'dark-on-tertiary-container': '#CFE8E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161312',
+        'dark-on-background': '#E9E1DF',
+        'dark-surface': '#161312',
+        'dark-surface-container-lowest': '#100E0D',
+        'dark-surface-container-low': '#1E1B1A',
+        'dark-surface-container': '#221F1E',
+        'dark-surface-container-high': '#2D2928',
+        'dark-surface-container-highest': '#383433',
+        'dark-on-surface': '#E9E1DF',
+        'dark-on-surface-variant': '#C4B1AC',
+        'dark-outline': '#9C8E8A',
+        'dark-outline-variant': '#504441',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Gilda Display"', 'sans-serif'],
+        'headline': ['"Gilda Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .palette-wash {
+      background: linear-gradient(180deg, #ECE4EE 0%, #F3E3DC 55%, #FBF9F6 100%);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-pastel-lilac selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../storefront-home/StorefrontHome.html" class="font-headline text-headline-md text-light-on-surface tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Maren &amp; Co.</span>
+        </a>
+
+        <nav aria-label="Primary Dress Categories" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../storefront-home/StorefrontHome.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">New Arrivals</span>
+          </a>
+          <a href="../storefront-home/StorefrontHome.html#catalog" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Black Tie</span>
+          </a>
+          <a href="../storefront-home/StorefrontHome.html#catalog" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Garden Party</span>
+          </a>
+          <a href="../bridesmaid-edit/BridesmaidEdit.html" class="font-label text-label-lg text-light-on-surface underline underline-offset-8 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Bridesmaid</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="relative hidden lg:flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search dresses, fabrics..." aria-label="Search dresses" class="w-56 rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-9 pr-4 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          </div>
+
+          <button type="button" aria-label="Saved dresses" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-label text-label-md text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+            <span class="tabular-nums" data-design-text-token="label-md">1</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../checkout/Checkout.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Bag (<span id="bm-bag-count" class="tabular-nums">2</span>)</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Intro Wash Band -->
+      <section class="palette-wash py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="label-md">
+              Bridesmaid Palette Studio
+            </span>
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Mix silhouettes in one cohesive color story
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Select a tonal palette below to preview how four complementary dress silhouettes look side by side, or order complimentary silk &amp; crepe swatches.
+            </p>
+          </div>
+
+          <!-- Palette Selector Pills -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs" role="tablist" aria-label="Wedding color palettes">
+            <button type="button" onclick="selectPalette(&#39;sage&#39;, this)" class="pal-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 font-label text-label-md">
+              <span class="w-3.5 h-3.5 rounded-full border border-light-on-primary/40" style="background-color: #C8D5CD;"></span>
+              <span data-design-text-token="label-md">Celadon &amp; Ivory</span>
+            </button>
+            <button type="button" onclick="selectPalette(&#39;rose&#39;, this)" class="pal-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-2 font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="w-3.5 h-3.5 rounded-full border border-light-outline-variant" style="background-color: #EBD5CE;"></span>
+              <span data-design-text-token="label-md">Champagne &amp; Dusty Rose</span>
+            </button>
+            <button type="button" onclick="selectPalette(&#39;lilac&#39;, this)" class="pal-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-2 font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="w-3.5 h-3.5 rounded-full border border-light-outline-variant" style="background-color: #D9CEE3;"></span>
+              <span data-design-text-token="label-md">Lavender &amp; Mist</span>
+            </button>
+            <button type="button" onclick="selectPalette(&#39;ink&#39;, this)" class="pal-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-2 font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="w-3.5 h-3.5 rounded-full border border-light-outline-variant" style="background-color: #232938;"></span>
+              <span data-design-text-token="label-md">Midnight &amp; Espresso</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coordinated 4-Dress Lineup -->
+      <section class="py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 id="palette-heading" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Celadon &amp; Ivory Edit</h2>
+              <p id="palette-sub" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Botanical greens paired with soft ivory for garden and estate weddings.</p>
+            </div>
+            <button type="button" onclick="requestSwatches()" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-2.5 font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg">Order Free Swatch Kit</span>
+            </button>
+          </div>
+
+          <p id="swatch-confirm" hidden class="rounded-md bg-light-surface-container-low px-gutter-md py-3 font-label text-label-md text-success" data-design-text-token="label-md">
+            Complimentary 4-fabric swatch kit added to your bag.
+          </p>
+
+          <div id="lineup-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Rendered by script -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Maren &amp; Co.</span>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">An independent dress house dedicated exclusively to modern occasion and everyday silhouettes.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface mb-1" data-design-text-token="label-md">Dress Codes</span>
+          <a href="../storefront-home/StorefrontHome.html#catalog" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="body-md">Black Tie Gowns</span></a>
+          <a href="../storefront-home/StorefrontHome.html#catalog" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="body-md">Garden Party Midis</span></a>
+          <a href="../bridesmaid-edit/BridesmaidEdit.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface"><span data-design-text-token="body-md">Bridesmaid Edit</span></a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface mb-1" data-design-text-token="label-md">Fit &amp; Care</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Size &amp; Length Guide</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Silk &amp; Linen Care</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Complimentary Hemming</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface mb-1" data-design-text-token="label-md">Client Studio</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">atelier@marenco.studio</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">San Francisco · New York</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="6a1b6cba1a8ec519===../../images/dress_celeste_sage.jpg|||a41850086d0c0c9a===../../images/dress_clara_sage.jpg|||5d8c023bc44999c3===../../images/dress_nora_ivory.jpg|||672c144b1579d0f8===../../images/dress_junia_butter.jpg|||798ca94a1e0b7b3a===../../images/dress_aurelia_champagne.jpg|||c87562a11bf24d55===../../images/dress_sienna_blush.jpg|||5d8c023bc44999c3===../../images/dress_nora_ivory.jpg|||53f6e6ff8af55854===../../images/dress_maeve_lilac.jpg|||53f6e6ff8af55854===../../images/dress_maeve_lilac.jpg|||6a1b6cba1a8ec519===../../images/dress_celeste_sage.jpg|||c87562a11bf24d55===../../images/dress_sienna_blush.jpg|||798ca94a1e0b7b3a===../../images/dress_aurelia_champagne.jpg|||35e7788e10605586===../../images/dress_margot_ink.jpg|||0067974d42946433===../../images/dress_elena_espresso.jpg|||6f4ef74a18c32702===../../images/dress_aurelia_terracotta.jpg|||a41850086d0c0c9a===../../images/dress_clara_sage.jpg">
+    const PALETTES = {
+      sage: {
+        title: "Celadon & Ivory Edit",
+        sub: "Botanical greens paired with soft ivory for garden and estate weddings.",
+        dresses: [
+          { name: "Celeste Pleated Sweetheart Midi", role: "Maid of Honor · Chiffon", price: 315, img: "https://lh3.googleusercontent.com/aida/ALJJyrDDrcVzEX9U2ftpfzEf7UOqphFgq4HwjjlmQIjWlW2TIWef1EYc9q5DeZO5lwbZ7d8J6hQWRRz7tQKUHN2zqPnyDMS6cE8Gv942gMVWil1T_mr7lkwVjpVmnnVw6PpPsQTwcLmy1KX0bbnuBj-RieL6bJ7xzbpraM00fJteoyLmrA4XzJZPqX1gBIWpHzCprzU-7o0dO8dr1lW6ibZPyGjqXYg5kY_23H9xWNKGgpBhoyuigRqsqy59TqNL", bg: "bg-pastel-sage" },
+          { name: "Clara Draped Column Gown", role: "Floor Gown · Cowl Neck", price: 390, img: "https://lh3.googleusercontent.com/aida/ALJJyrCqZPSf45I1JdvSe0o0ZEQoHcPhPb66Cw1apscNZuRQLw5aPJ8b4lDUm_DdeYgEIJDj3EFxVhFNcG5ZLKU5d9ZOdKT6GUaUxCS8YvZ5K8Klp1RtZsSzkGK67rT7aFUf8N_O9wtP_Fs_iTlwkoEKCl8JMmfcSgyYchVm5oonZ0iDzaV2iTKXvIcmriFcF_FL6O1b7iunNQoS_ofJMNjFPLu89PUoZnH_70T6pB9XnIXlxtzmzAbE14GJ_Lc", bg: "bg-pastel-sage" },
+          { name: "Nora Linen Square-Neck Midi", role: "Structured A-Line · Midi", price: 220, img: "https://lh3.googleusercontent.com/aida/ALJJyrC4HvPJMM1-31AMPU2BKLzZ56GAEc5BWEOPgbN_oZvBa3yd6Vh7qGAHx_NKs-aNbjCkOnUBWciqPpcARZklmW88eiew7Us-p9BuGaERXbuip3t5dnxdIYkszqDEI7IOXjriaqDdbW4nKzWeVvMUOmEQ7Fwgr3yQF73ikFpLckgA8LA18yOT42O8UQAQvTT1prPRG99iJGdAUGyPOtYldlPY6li4ho6GpvbJo3NwM-gNEIGGyeBZDqRid2o", bg: "bg-pastel-cream" },
+          { name: "Junia Tiered Poplin Sundress", role: "Outdoor Ceremony · Midi", price: 195, img: "https://lh3.googleusercontent.com/aida/ALJJyrArGOU6SYUmjwypB3MkHrhbcZnqt4t4kkSdV79BubLuyGqwGG3Alpjiq6XyXUPfwHlMaHw6SdQWQACB1UcTZbp-0xxruVkCRNaL_3xnucsVRI2imfy_b5cr_qahGnIQPJimVd3F045foW9ybreh1E5ES_cqm5LkJd7-4tYwdg0ayOXwLgUu4Q3c-qrqRbLdemrcM2taaynUGMREPBE3GI7yNdZesosB4bX-qJMacHYApGdUisfgo3p3V9r7rQ", bg: "bg-pastel-cream" }
+        ]
+      },
+      rose: {
+        title: "Champagne & Dusty Rose Edit",
+        sub: "Warm blush tones across bias-cut silk, pleated chiffon, and linen.",
+        dresses: [
+          { name: "Aurelia Draped Silk Gown", role: "Maid of Honor · Maxi", price: 440, img: "https://lh3.googleusercontent.com/aida/ALJJyrATYwYcAdV1rV7zFvS5Wv_xzjY2w1Bax0bHduM4cNt9siOsIJwbs-OTcsoFlj99mIycBgtMD2afeTPuS0UvmsnyGhN1c1Ar0RYu-m_tLqTTrZZff453tREF_NuIcB_91QhZJJHHKUyMUU0dv1eO20bq5lk1mKDAbRDKVHhQJ5MmJa5hajND-sz1OE5hb2QlOdj5ueh_slv_qbcQX7gwl-BRrftSuIwu28ypDNDUvn5DZaD8ipj9rgEInExyKzycxlZx", bg: "bg-pastel-cream" },
+          { name: "Sienna Pleated Chiffon Wrap", role: "Wrap Silhouette · Midi", price: 285, img: "https://lh3.googleusercontent.com/aida/ALJJyrCJUd_WmEDFri0SnT1oCT_MkNOycui8lMzx6_PWGCGiE4QpbUP-a_pIkRQkpAY7efWtV5XnzuQ5eLsZaBPMKAWh97nWGmvo2-aHiOh-6pIvJBEAZ5yrBiAktGHJJWqUo8uCfPje32iSFncfX_e48F124c-SMVYBeZTdPIP0hmdUdFTuuA3KbMYv7vaRvqW8Uuiqf05BXvMCCpv96QtJS4TjKocDqBfqsGL5G6-_QR4lIEi53WVx258bXg5YmQ", bg: "bg-pastel-blush" },
+          { name: "Nora Linen Square-Neck Midi", role: "Structured A-Line · Midi", price: 220, img: "https://lh3.googleusercontent.com/aida/ALJJyrC4HvPJMM1-31AMPU2BKLzZ56GAEc5BWEOPgbN_oZvBa3yd6Vh7qGAHx_NKs-aNbjCkOnUBWciqPpcARZklmW88eiew7Us-p9BuGaERXbuip3t5dnxdIYkszqDEI7IOXjriaqDdbW4nKzWeVvMUOmEQ7Fwgr3yQF73ikFpLckgA8LA18yOT42O8UQAQvTT1prPRG99iJGdAUGyPOtYldlPY6li4ho6GpvbJo3NwM-gNEIGGyeBZDqRid2o", bg: "bg-pastel-cream" },
+          { name: "Maeve Satin Halter Cocktail", role: "Halter Neck · Tea Length", price: 265, img: "https://lh3.googleusercontent.com/aida/ALJJyrATjdtoS8vqkfeOHxRbBxqwU1g4Vyj9HqpiJ0lUOiv-Oeh9cmHHLC_EcaezzhJ_XhHL4wIHGhtzeYUpdNYF1N2yC7C318chJ_gbfs6H1m6izaYFxnsTTSj9rx2NJ9sKHjfLSwV7_UBTmbhS2BZOUfvlfCuIEVFVfNmxm_b1I9eoi1BQRVvN4u9MSnVXbloT55hKNdTyzi--3u7mc5dAaO-ifeQXcxwtroeX-qSho4vU7yv-tWALBXxZvaw", bg: "bg-pastel-lilac" }
+        ]
+      },
+      lilac: {
+        title: "Lavender & Mist Edit",
+        sub: "Luminous cool pastels in satin, chiffon, and matte crepe.",
+        dresses: [
+          { name: "Maeve Satin Halter Cocktail", role: "Halter Neck · Tea Length", price: 265, img: "https://lh3.googleusercontent.com/aida/ALJJyrATjdtoS8vqkfeOHxRbBxqwU1g4Vyj9HqpiJ0lUOiv-Oeh9cmHHLC_EcaezzhJ_XhHL4wIHGhtzeYUpdNYF1N2yC7C318chJ_gbfs6H1m6izaYFxnsTTSj9rx2NJ9sKHjfLSwV7_UBTmbhS2BZOUfvlfCuIEVFVfNmxm_b1I9eoi1BQRVvN4u9MSnVXbloT55hKNdTyzi--3u7mc5dAaO-ifeQXcxwtroeX-qSho4vU7yv-tWALBXxZvaw", bg: "bg-pastel-lilac" },
+          { name: "Celeste Pleated Sweetheart Midi", role: "Pleated Chiffon · Midi", price: 315, img: "https://lh3.googleusercontent.com/aida/ALJJyrDDrcVzEX9U2ftpfzEf7UOqphFgq4HwjjlmQIjWlW2TIWef1EYc9q5DeZO5lwbZ7d8J6hQWRRz7tQKUHN2zqPnyDMS6cE8Gv942gMVWil1T_mr7lkwVjpVmnnVw6PpPsQTwcLmy1KX0bbnuBj-RieL6bJ7xzbpraM00fJteoyLmrA4XzJZPqX1gBIWpHzCprzU-7o0dO8dr1lW6ibZPyGjqXYg5kY_23H9xWNKGgpBhoyuigRqsqy59TqNL", bg: "bg-pastel-sage" },
+          { name: "Sienna Pleated Chiffon Wrap", role: "Wrap Silhouette · Midi", price: 285, img: "https://lh3.googleusercontent.com/aida/ALJJyrCJUd_WmEDFri0SnT1oCT_MkNOycui8lMzx6_PWGCGiE4QpbUP-a_pIkRQkpAY7efWtV5XnzuQ5eLsZaBPMKAWh97nWGmvo2-aHiOh-6pIvJBEAZ5yrBiAktGHJJWqUo8uCfPje32iSFncfX_e48F124c-SMVYBeZTdPIP0hmdUdFTuuA3KbMYv7vaRvqW8Uuiqf05BXvMCCpv96QtJS4TjKocDqBfqsGL5G6-_QR4lIEi53WVx258bXg5YmQ", bg: "bg-pastel-blush" },
+          { name: "Aurelia Draped Silk Gown", role: "Cowl Neck · Maxi", price: 440, img: "https://lh3.googleusercontent.com/aida/ALJJyrATYwYcAdV1rV7zFvS5Wv_xzjY2w1Bax0bHduM4cNt9siOsIJwbs-OTcsoFlj99mIycBgtMD2afeTPuS0UvmsnyGhN1c1Ar0RYu-m_tLqTTrZZff453tREF_NuIcB_91QhZJJHHKUyMUU0dv1eO20bq5lk1mKDAbRDKVHhQJ5MmJa5hajND-sz1OE5hb2QlOdj5ueh_slv_qbcQX7gwl-BRrftSuIwu28ypDNDUvn5DZaD8ipj9rgEInExyKzycxlZx", bg: "bg-pastel-cream" }
+        ]
+      },
+      ink: {
+        title: "Midnight & Espresso Edit",
+        sub: "Deep evening tones in silk velvet and heavyweight satin for black-tie celebrations.",
+        dresses: [
+          { name: "Margot Velvet Column Gown", role: "Floor Gown · Sleeveless", price: 425, img: "https://lh3.googleusercontent.com/aida/ALJJyrBe3w3UiLG9oJevGxw00_YRApNqjBQg2Rh0in-quPjige14Yy7Qhl-iFqm42196ubcQ42qpbygdHfnW8b1pwaSaaM_PI44HDv1fnHB6Gk2-fFHDU8KcUtTt3saJE53TJ4-00vSNIVrS9opaDuWBXiWoDmNCgooRORSinxaYl4UnGt7-_UOahbMV3YNkvPIMa6MRZ09sHHsGy14H3cPmkjEYlVyBm2Fm-VB9fX4mOt1bbIx5B7UrLAsb-OE", bg: "bg-pastel-lilac" },
+          { name: "Elena Off-Shoulder Silk Maxi", role: "Off-Shoulder · Maxi", price: 410, img: "https://lh3.googleusercontent.com/aida/ALJJyrARhqQj-PGtP7YGMflbL0rgoZ1pOVvZPlc2aI543bHxnq_F4Hr1zaZQQgux4FJ2F12vRkZgzWrE29cJkPhd4Vl8LyDRtujKo3AaYsf8EtmSrnAzF1kXiUTQ1cCq1D5PUMXv7t7wwrzjoDCiJW-Uo6cqQFgn5XNuCVF-rpzggcsnW_QqlAwrgV0i3s-RcXZvZ-8IchpKYRQxRL_VlDuttZo2hKdFaXdrAFFOYlWKKxctvuogDcP3Yo4hIqVQAnif", bg: "bg-pastel-cream" },
+          { name: "Aurelia Draped Silk Gown", role: "Terracotta Satin · Maxi", price: 440, img: "https://lh3.googleusercontent.com/aida/ALJJyrDbCpTybhbFWFpCM6t52cALaffsFoOXqBE6Fepz2khAfnbNpigQmC4FFQAlhGixTf4uRMZwIruZ3_0WvklYtkBtUKdEN5B9ug3KAk-GbNuk_kCZYkUKQoyFrmUawrJe6VtVIm9j9oWldAAmvkyYzEFibJ8u2DjcVkOj3sljpsQlQAygozI2SMC2XGW9vr7rzm0BOHBpWJay-Ae6Dc_nmW9THGPxttOaXZ4Frao-j1ARwWKTwWcvkBfexgwlLh4QEKdvlQ", bg: "bg-pastel-blush" },
+          { name: "Clara Draped Column Gown", role: "Floor Gown · Cowl Neck", price: 390, img: "https://lh3.googleusercontent.com/aida/ALJJyrCqZPSf45I1JdvSe0o0ZEQoHcPhPb66Cw1apscNZuRQLw5aPJ8b4lDUm_DdeYgEIJDj3EFxVhFNcG5ZLKU5d9ZOdKT6GUaUxCS8YvZ5K8Klp1RtZsSzkGK67rT7aFUf8N_O9wtP_Fs_iTlwkoEKCl8JMmfcSgyYchVm5oonZ0iDzaV2iTKXvIcmriFcF_FL6O1b7iunNQoS_ofJMNjFPLu89PUoZnH_70T6pB9XnIXlxtzmzAbE14GJ_Lc", bg: "bg-pastel-sage" }
+        ]
+      }
+    };
+
+    let bagCount = 2;
+    function renderLineup(key) {
+      const p = PALETTES[key];
+      document.getElementById("palette-heading").textContent = p.title;
+      document.getElementById("palette-sub").textContent = p.sub;
+      document.getElementById("lineup-grid").innerHTML = p.dresses.map(d => `
+        <article class="h-full flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../dress-detail/DressDetail.html" class="aspect-[4/5] w-full overflow-hidden rounded-md ${d.bg} block">
+              <img src="${d.img}" alt="${d.name}" class="w-full h-full object-cover object-top hover:scale-[1.02] transition-transform duration-surface-enter" />
+            </a>
+            <div class="flex items-baseline justify-between gap-2 pt-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${d.name}</h3>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="body-md">$${d.price}</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">${d.role}</p>
+          </div>
+          <a href="../dress-detail/DressDetail.html" class="mt-1 inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest py-2 font-label text-label-md text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Select Size &amp; Length</span>
+          </a>
+        </article>
+      `).join("");
+    }
+
+    function selectPalette(key, btn) {
+      document.querySelectorAll(".pal-chip").forEach(el => {
+        el.className = "pal-chip inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-2 font-label text-label-md hover:bg-light-surface-container-low";
+      });
+      btn.className = "pal-chip inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 font-label text-label-md";
+      renderLineup(key);
+    }
+
+    function requestSwatches() {
+      bagCount += 1;
+      document.getElementById("bm-bag-count").textContent = bagCount;
+      document.getElementById("swatch-confirm").hidden = false;
+    }
+
+    renderLineup("sage");
+  </script>
+
+
+</body></html>
